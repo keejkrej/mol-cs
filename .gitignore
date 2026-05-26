@@ -1,0 +1,36 @@
+# Build
+bin/
+obj/
+out/
+*.user
+*.suo
+*.cache
+*.log
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.DotSettings.user
+
+# WinUI / MSIX
+AppPackages/
+BundleArtifacts/
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+*.publishproj
+*.pfx
+
+# NuGet
+packages/
+*.nupkg
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Test
+TestResults/
+coverage/
